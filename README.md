@@ -1,5 +1,8 @@
 # Rattle
 
+# FUCK ANTHROPIC
+# FUCK DARIO AMODEI
+
 Research preview. Not maintained and not accepting contributions.
 
 > [!WARNING]
